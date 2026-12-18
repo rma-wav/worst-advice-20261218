@@ -1,0 +1,14 @@
+{
+  "description": "One line about the worst advice ever actually followed, written deterministically to entry.txt.",
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "name": "worst-advice-20261218",
+  "private": true,
+  "scripts": {
+    "start": "node main.ts"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
